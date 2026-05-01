@@ -1,0 +1,171 @@
+userName,score,at,content,sentimen_roberta,sentimen_indobert
+Dewi Maya Lukitasari,1,2026-04-30 13:53:41,aplikasi sama web sama sama ga jelas.,negative,LABEL_1
+Alim Muhyidin,1,2026-04-30 12:06:51,banyak bug jadi lemot & eror,negative,LABEL_4
+Muhamad Djupri,1,2026-04-30 11:48:43,rubah password ajha susah banget gara bug,negative,LABEL_4
+linda puspita,1,2026-04-30 11:39:03,"makin kesini makin ribet, login di coretax gagal terus, padahal smua udah bener ngisinya. ini yang katanya memudahkan ??",negative,LABEL_4
+kang kosasih,1,2026-04-30 11:32:30,mau login susah swafoto error jadi ga bisa login,negative,LABEL_4
+Sarah Nurazizah,1,2026-04-30 09:56:22,jelek bgt apk nya kebanyakan di korupnya,negative,LABEL_4
+midi kriing,1,2026-04-30 09:43:01,gajelas mau login aja di bikin ribet,negative,LABEL_4
+Natan Winona,4,2026-04-30 09:04:51,bagus,positive,LABEL_1
+Michael rangga,1,2026-04-30 07:51:05,"aplikasi sampah, bayar pajak taat tapi penggunaan aplikasi jelek",negative,LABEL_4
+Ihsan Firdaus,1,2026-04-30 07:34:12,"padahal aplikasi ini sangat diperlukan di dunia kerja, eh malah pembuat aplikasi kek lontong",negative,LABEL_2
+ekall _,1,2026-04-30 07:17:22,benerin website lu mao bikin NPWP aja susah setengah mati,negative,LABEL_2
+Muhamad Edo,5,2026-04-30 07:04:23,terbantu dengan pelayanan ini terimakasih 🙏,positive,LABEL_4
+Euginus Supriatna,1,2026-04-30 06:48:48,take down ajalah aplikasi ga berguna ini,negative,LABEL_4
+Winsanggeni G. A. Prihantoro,3,2026-04-30 06:47:48,"seharusnya dengan app ini, proses pelaporan jadi lebih mudah. Sangat disayangkan, belum bisa dioperasikan sebagaimana mestinya. Mohon diperbaiki 🙏",negative,LABEL_4
+Pandu P.,1,2026-04-30 03:08:52,"Aplikasi kentang, mau masuk akun gabisa². siaa siaa uang pajak gw 👎",negative,LABEL_4
+Heni Astuti,2,2026-04-30 02:49:23,aplikasi sering errror saat digunakan,negative,LABEL_4
+qt dedy,1,2026-04-30 02:25:25,apk ajg bikin ribet 10 orang doang masuk ke link dah error,negative,LABEL_2
+S. Ismail,1,2026-04-30 00:46:20,bikin habis pulsa kirim otp dan akhirnya gagal terus aktivasi dan setiap masukkan email dan no hp yang benar selalu terjawab no hp tidak valid,negative,LABEL_4
+ROHANI CNL,5,2026-04-29 18:41:42,apk sampah ga bisa di gunakan,negative,LABEL_4
+Mel K,1,2026-04-29 16:41:32,aplikasi bodoh... ribet amaaaat... mo login aja susa baget ! isi form nya apalagi.. weleh weleh... konsep jadul yg ketinggalan jaman !,negative,LABEL_2
+Arvan Sitorus,1,2026-04-29 15:10:03,"ga jelas memang aplikasi buatan pemerintah ni, aplikasi kek zaman bahela gada maju2nya, banyak bugnya. giliran pajak ajak dicomot sana-sini. buat aplikasi bagus aja pelit bnget. 👎",negative,LABEL_4
+Yusron,1,2026-04-29 13:05:40,Gimana aplikasi pemerintah ini? niat bikin aplikasi mudab apa nggk sih susah bngt kalau mau laporan pajak,negative,LABEL_4
+Erlina Sasmita,1,2026-04-29 11:17:10,ini apk DJP yang melayani publik dibawah kemkeu harusnya mudah di akses saya yakin dana membuat apk ini cukup besar agar bisa digunakan seluruh rakyat indonesia dgn mudah 😌,positive,LABEL_4
+kiper pul,1,2026-04-29 11:16:06,"gaji udah dipotong pajak, masih aja kita yang repot buat lapor",negative,LABEL_4
+Random,1,2026-04-29 10:10:24,"aplikasi apaan ini yang benar dikit lah kalau buat nya, sekelas pemerintah buat gini aja pernah benar",negative,LABEL_4
+M Yusup,2,2026-04-29 08:16:38,"loginnya susah,padahal sudah terverifikasi",negative,LABEL_4
+Surya Brata,5,2026-04-29 07:40:07,good,positive,LABEL_1
+Muhammad Tohir,1,2026-04-29 07:38:27,mengecewakan banget,negative,LABEL_1
+Ahmad Saikoni,1,2026-04-29 07:21:07,"sudah di potong masih harus lapor,telat denda memang di Konoha ini kalau bisa rumit kenapa harus mudah cokkkkk...",negative,LABEL_4
+Mario Yeah,5,2026-04-29 06:33:06,oke jos,negative,LABEL_1
+Saiful Mozav,5,2026-04-29 05:37:49,bagus,positive,LABEL_1
+Ari Binuko,2,2026-04-29 02:38:45,"Aplikasi di gunakan ribet dan sangat jauh dari harapan, kalau belum bisa buat yang simple dan bagus, karena saat buat laporan sedang lihat atau pindah aplikasi lain balik ke DJP jadi sangat sulit dibuka kembali data yang sudah tersimpan saat dipanggil lagi gagal terus dan buat baru lagi konsepnya tidak bisa juga bukan mempercepat laporan jadi malah bikin lambat... seharusnya ditest dahulu sebelum di launching... hadehhhh",negative,LABEL_4
+Panggah Setiyo Adi,1,2026-04-29 02:32:59,"saat validasi kontak muncul 2 pop up, yang satu sukses yang satu gagal wkwkwk,aplikasi pemerintah rata2 selalu bermasalah, birokrasi ruwet, dan makan pulsa. gk heran si",negative,LABEL_4
+Yudhi Irnando,3,2026-04-29 01:25:34,"gk pernah bisa masuk setelah log in, layar blank putih, dan saran untuk informasi pengikinian data dukcapil dibuat automatis koneksi ke dukcapil, atau alternatf bisa secara online, karna tdk semua org bisa utk kekantor pajak langsung",neutral,LABEL_4
+Rival Aradea,1,2026-04-29 01:19:04,"aplikasi sampah web jga sampah mau daftar aja susah, kode otp ga dikirim"", foto eror mulu ga guna ni aplikasi",negative,LABEL_4
+teguh pranoto,1,2026-04-28 22:30:13,terburuklah intinya.,negative,LABEL_1
+Hassan Khan,1,2026-04-28 17:57:18,effort udah jam 1 malem buat aktivasi eh nyatanya kesalahan melulu. udah bener tahun kemarin pake e-filling lebih gampang.nggak kaya gini susahnya minta ampun!!,negative,LABEL_2
+Dark Night,1,2026-04-28 14:02:50,DISURUH LAPOR PAJAK TAPI DIBIKIN PUSING CARA LAPORNYA... PANTESAN PADA MALES BIKIN SPT...,negative,LABEL_1
+Dwi Waluyo,1,2026-04-28 13:13:53,"dah kita bayar pajak,masih disuruh laporan,masih dipersulit lagi aplikasinya susah dibuka..menunya g suport ...",negative,LABEL_4
+Yusuf Firmansyah,1,2026-04-28 10:03:33,aplikasi nyusahin bukanya mempermudah malah mempersulit kacau birokrasi/ sistem,negative,LABEL_2
+Dady Sugiarto,1,2026-04-28 06:58:24,bisa bikin aplikasi ngga sih kerja cuma main² aja,negative,LABEL_4
+Lamiran Ponorogo,1,2026-04-28 04:47:07,terjadi kesalahan terus,negative,LABEL_1
+Thomas Adi Saputra,2,2026-04-28 03:20:37,Ruwet login nya,negative,LABEL_1
+Laode Faliha,5,2026-04-27 18:30:24,terbaik,positive,LABEL_1
+Spiderman Jp006,1,2026-04-27 15:52:11,sampah login susah,negative,LABEL_1
+Senja,1,2026-04-27 14:14:14,"Bolak balik login terus, kenapa malah nyusahin warga sihhhh",negative,LABEL_4
+Lois Adolf,5,2026-04-27 13:48:06,ok,negative,LABEL_1
+Abu Bakar Sidik,1,2026-04-27 11:40:56,"gimana sih login aja ga bisa, disuruh aktivasi akun selalu eror, webnya sama aja lagi eror mulu, disuruh pajak malah eror terus gimana sih",negative,LABEL_4
+Deny Putra,1,2026-04-27 08:14:05,Punya Instansi Negara Tapi Heran APK nya Kok Kayak Sampah..,negative,LABEL_2
+Cahya Ramdhan,1,2026-04-27 05:14:01,"sekelas ditjen pajak ngeluarin aplikasi kek begini, bott banget kaga bisa digunain sama sekali, makan pulsa, boro² bisa masuk, perbaiki aplikasi dan orang yg cipatin nih aplikasi juga",negative,LABEL_4
+ERIK SAPUTRA,1,2026-04-27 03:11:21,"aplikasi nyusahin, org mau aktivasi akun dikit2 error, udh error dilempar ke website pulak, tambah error",negative,LABEL_4
+Anak Kebun,1,2026-04-27 03:06:02,barang kalo dbuat pemerintah bukanya jadi solusi malah bikin tambah masalah.,negative,LABEL_2
+Parid Ridwan,1,2026-04-26 13:29:12,aplikasi kalo buatan pemerintah selalu main-main..padah rakyatnya mau taat kdp negara aja susah bgt aksesnya🤣,negative,LABEL_4
+Muhammad Yusuf,1,2026-04-26 12:36:29,fungsi aplikasi buat apa?,negative,LABEL_2
+Gelar Nurhamzah,1,2026-04-26 07:07:25,APLIKASI TIDAK BERGUNA,negative,LABEL_1
+riskan iskandar,2,2026-04-25 15:34:13,susah masuk ke aplikasinya,negative,LABEL_3
+Pauji do,1,2026-04-25 03:19:34,naajissss apk sekelas pemerintah aja ngisi Otp errorrr jelas jelass tuhhh otp udh bnerrr,negative,LABEL_4
+Mochamad Rasyid,1,2026-04-25 00:13:52,halah tataian,negative,LABEL_1
+Sang abdul,1,2026-04-24 14:55:43,apk perusahaan kecil lebih baik dari apk ini,positive,LABEL_4
+Valents Pantoro,1,2026-04-24 13:49:19,Email aktivasi sama nomer telfon dipermudah jangan dipersulit,neutral,LABEL_4
+Robertus sumarno Sumarno,5,2026-04-24 08:58:50,bguss,neutral,LABEL_1
+C ichsan,1,2026-04-24 04:12:53,sampah gangguan mulu,negative,LABEL_1
+hasimin sheva,1,2026-04-24 03:17:03,untuk apa di ubah dari djp ke cortec.. susah anjay,negative,LABEL_4
+Bang Syuu,2,2026-04-23 13:55:37,"mohon maaf yh,gw udh berusaha buat hal sepele semacam pindah wilayah npwp udh otw ke kantor di arahin lagi ke apk udh login di apk malah eror ganti hp Masi tetap eror ini singaja buat nambah pengangguran di indo atau gimanah? gw cuman orang kecil,liat fitur' apk nya pada nggk masuk akal,bolak balik nyari jaringan,ambil foto masuk lagi. buat orang kecil kek gw aja kerja di ribet kan gini.mohon di perbaiki ini suara rakyat.. mohon di baca chat ku yang Tidk penting ini semoga bermanfaat.",negative,LABEL_4
+Deni Prayoga,1,2026-04-23 13:46:07,aplikasi sampah!!!,negative,LABEL_1
+Febiaugust Alfanhaira,1,2026-04-23 12:27:35,"Aplikasi pekok emang pemerintah gabecus bikin aplikasi pelayanan online anggaran doang gede bikin aplikasi online kaya gini aja susah diakses login lah aktivasi lah,buat aktivasi aja gabisa bisa nge Bug terossss",negative,LABEL_4
+Muhammad Bagus,1,2026-04-23 10:42:07,"ngebang, gak bisa di pencet",negative,LABEL_4
+Badri Safitri,1,2026-04-23 09:09:19,sangat dipersulit.,negative,LABEL_1
+Fobtile Tail,1,2026-04-23 07:01:01,"aplikasi apaan klo daftar ujung-ujungnya di arahin ke browser, mana udah diikuti semua langkah nya malah terjadi kesalahan. paling engga kayak super app polri, daftar nya gampang ga diarahin ke browser, dan ga perlu kirim kode lewat otp(pulsa)",negative,LABEL_2
+Muhammad Farid Zulfikar,1,2026-04-23 05:00:58,"APLIKASI PEMERINTAH BANYAK BUG ERROR, BAYAR PAJAK NOMOR SATU PERBAIKAN APLIKASI TIDAK PERLU",negative,LABEL_2
+Haduh yoo,5,2026-04-23 04:08:00,ah syudahlah,negative,LABEL_4
+BUKAN MAEN,1,2026-04-23 00:49:42,aplikasi sakit kepala🤬,negative,LABEL_1
+JiPi_ Jip,1,2026-04-22 14:17:14,buat daftar foto saja lemotnya minta ampun. eror pas sudah berhasil foto. buang-buang anggaran saja ciptain apk busuk !,negative,LABEL_2
+Choarul Apriansah,1,2026-04-22 13:36:01,bagus,positive,LABEL_1
+Lutfi Mutaqin,1,2026-04-22 10:55:51,pajak rakyat besar tapi aplikasi nya busuk kaya gini? gila,negative,LABEL_4
+Hary AE (Hary),2,2026-04-22 08:39:32,"aplikasi sulit di pakai , saat lupa passphares ingin dapat passphares yang baru tidak bisa , padahal sangat di butuhkan saat melaporkan perpajakan",negative,LABEL_1
+Dee,2,2026-04-22 03:59:50,"plis lah kalau misalnya data tertentu harus pakai input fields capslock, dikasih warning untuk usernya. jangan cuman kasih alert ""Operasi Gagal, we can not verify your identity"", tapi ga di mention salahnya dimana. saya berulang kali ga bisa login, ternyata karena di email harusnya diketik dalam font kapital.",negative,LABEL_4
+Mughni Alfatiroh,1,2026-04-22 02:44:11,"apa gunanya ini apk, tidak bisa ganti kata sandi, selalu eror padahal sudah isi data dengan benar. apk tidak jelas .",negative,LABEL_4
+Tian Ahmad,1,2026-04-21 22:29:06,"aplikasi apaan si,di ikutin langkah 2nya malah terjadi kesalahan terus....kacau",negative,LABEL_4
+sugianto paleo,4,2026-04-21 09:00:59,bagus,positive,LABEL_1
+Iin Sanjaya,5,2026-04-21 08:38:42,mantap,positive,LABEL_1
+febrie bagau,5,2026-04-21 02:59:07,terbaik,positive,LABEL_1
+Hariyatna,1,2026-04-21 00:18:04,"Bukan nya mempermudah masyarakat malah nyusahin aja,apk sama org pemerintahan nya sama aja sama sama cacat akal.Data udh lengkap mau validasi malah error sendiri apk cacat",negative,LABEL_4
+Hendi Wahyudi,5,2026-04-20 12:47:10,ok,negative,LABEL_1
+Rocky Exsan Saputro,1,2026-04-20 07:47:15,"Gak guna,",negative,LABEL_1
+Melicha Nova Briyanty,1,2026-04-20 05:47:43,saya sudah ngisi semua dengan benar kenapa tidak bisa di verification trs kolom ke 3 juga tidak bisa diisi ini gimana to long diperbaiki lagi apk nya,negative,LABEL_4
+Anggi,1,2026-04-20 04:59:54,"mau login eror terus, verifikasi kontak ga bisa"", pulsa ada pdhl,",negative,LABEL_1
+Marboro Marboro,5,2026-04-20 04:20:12,baik,positive,LABEL_1
+zadrak nenobais,5,2026-04-20 01:38:33,bagaimana cara meleporkan pajak asn,neutral,LABEL_2
+Naufal aflah,1,2026-04-20 00:37:17,passpharse salah input mulu padahal dah ngikutin sesuai prosedur. servernya juga busuk sering eror,negative,LABEL_4
+Anisa Falah,1,2026-04-19 07:12:53,mau daftar aja susah bener et dah. verifikasi no hp kodenya kgk dikirim2,negative,LABEL_4
+Mas Reyy,1,2026-04-18 19:15:46,tolol tolol,negative,LABEL_3
+Ifdal Irman,1,2026-04-18 15:01:06,"ntah apa apa, login aja susah minta ampun, pasword salah lah, ID salah lah, ntah apa apa",negative,LABEL_4
+Vivi Devi,2,2026-04-18 13:23:20,g bisa di update tolong infonya,neutral,LABEL_4
+Rafka Rafardhan,2,2026-04-18 11:03:25,"Mua aktivasi akun aja susahnya minta ampun padahal email sama nomor telepon sudah benar, tetap aja nomot tidak cocok pas login.. hadehh, sudah hapus aja aplikasinya!",negative,LABEL_0
+Mansyur Tahir,3,2026-04-18 10:59:15,kami setiap thn sllu aktik bayar pajak,neutral,LABEL_4
+Edi Suparman,1,2026-04-18 10:19:06,"aplikasi gak guna, gak jelas,error muluu..payah",negative,LABEL_2
+M i N G,1,2026-04-18 09:04:13,kebiasaan aplikasi lokal kadang ada yg gk bagus,negative,LABEL_4
+Lombok Story,1,2026-04-18 05:39:55,"bagaimana mau bayar pajak ini, semua serba sulit, link onlinenya eror, serasa kemampuan th 2010, ini perlu IT yang kemampuan standarlah biar enggak ketinggalan amat, ini kayak orang yang enggak paham di suruh urus beginian ya jelas semuanya pada enggak bisa",negative,LABEL_4
+Mas RIWIN 33,1,2026-04-18 02:17:18,Aplikasi Paling Ribet.. Pembaruan Terus tapi Login makin Susah.. Id dan Pasword SDH Benar TPI kesalahan Login Terus... TIM IT nya Payah untuk aplikasi ini,negative,LABEL_2
+Happy Aja,1,2026-04-17 22:09:11,ngak berfungsi dengan baik,negative,LABEL_4
+Rendi Setianto,1,2026-04-17 17:51:52,daftar tidak bisa by online,neutral,LABEL_1
+Ferry 10!,1,2026-04-17 16:49:11,Jelek bgt sistem nya,negative,LABEL_4
+Jagokk12,1,2026-04-17 16:09:02,nyusahin mau daftar aja di persulit sinyal stabil verifikasi lama,negative,LABEL_4
+Hartati Trihapsari,1,2026-04-17 13:20:25,"aplikasi gajelas, udah masukin NIK tulisannya terjadi kesalahan mulu",negative,LABEL_4
+Mahfud Yuliawan,1,2026-04-16 15:20:30,MAAF BUSUK BANGET PAK APLIKASINYA. TOLONG DIPERBAIKI. TKS,negative,LABEL_1
+Nuer rahman,1,2026-04-16 12:43:20,aplikasi kontil,neutral,LABEL_1
+Luthfi Service (Luthfi service),1,2026-04-16 09:56:56,"lemot susah login, susah masuk mau di situs ataupun aplikasi",negative,LABEL_4
+Nur Palupi Pramitasari,1,2026-04-16 09:17:51,"Aplikasi gajelas, mau login malah gabisa mulu. Gimana sih???",negative,LABEL_4
+nengsi lusong,5,2026-04-16 08:37:20,kadang msh susah utk buka aplikasinya tp cukup membantu buat lapor pajak tahunan,positive,LABEL_4
+Ferlianno Putra,1,2026-04-16 06:46:07,aplikasi sangat tidak berguna,negative,LABEL_1
+Agus Setyawan,1,2026-04-16 05:41:34,dulu djp nggak sesulit saat ini ruwet dan susah tolong dong buat aplikasi yg mudah sudah disuruh laporan tapi aplikasi nggak jelas gini. terimakasih sl,negative,LABEL_4
+Mail El dorado,2,2026-04-16 05:30:11,"mau swabfoto gagal terus sudah 3 hari, gak diperbaiki perbaiki",negative,LABEL_2
+Qaisyan,1,2026-04-16 04:54:29,apk pemerintah the best bintang satu,neutral,LABEL_1
+Aldo P,1,2026-04-16 03:57:08,"gak ribet tapi udah berapa kali coba tetep aja gak bisa karena Address detail,padahal udah sesuai sama alamat rumah ,bikin emosi aja ,perbaikin ni 📍",negative,LABEL_4
+Asep Hidayat,1,2026-04-16 01:33:03,apk eror terus login susah nya setengah mati,negative,LABEL_4
+Barlianto Wibowo,1,2026-04-15 23:36:27,"apakah ini termasuk anggaran 1,3T itu?",neutral,LABEL_2
+Arvian Nur,1,2026-04-15 14:09:35,laporan SPT CORETAX SUSAHH PISANN LAHH,negative,LABEL_1
+Nur Evendy,1,2026-04-15 13:47:54,"masih mending pake aplikasi djp yg dulu, mau login error, aplikasi sampah",negative,LABEL_2
+Julia Nabila,1,2026-04-15 13:21:50,aplikasi ampas,neutral,LABEL_1
+Mukono,2,2026-04-15 13:19:36,Perlu dibenahi •••,negative,LABEL_1
+Aa Darul,1,2026-04-15 09:26:44,"aplikasi tolol, 🐶 ribet gedeg bet dah kaga jelas",negative,LABEL_4
+Indra Fadilah,1,2026-04-14 23:22:07,susah login padahal sepet terdaftar npwp cuma lupa sandi tetap aja gak membantu lupa sandinya mohon tuk di perbaiki lagi apknya min,negative,LABEL_4
+Pram Petok,1,2026-04-14 22:03:28,buruk lemot. bgus app yg dlu.,negative,LABEL_4
+rapi ahmad,2,2026-04-14 16:25:08,verifikasi kode nomer susah banget gak masuk masuk tolong dong di perbaiki biar gak nyusahin hadeh.,negative,LABEL_4
+Chanel Pemersatu,1,2026-04-14 15:24:07,niat ngurus pajak dipersulit.,negative,LABEL_4
+Ilma Nabila,1,2026-04-14 13:53:54,"pengisian pendaftarannya dipersulit,susah,padahal sudh benar data yang dimasukan tapi malah ga valid katanyaa,,bikin pusing",negative,LABEL_4
+Fauja Arifin,1,2026-04-14 08:43:01,"Sudah membuat berkali kali gagal. Bayangkan, tadi ke kantor pajak nya aja ga tau. Tolong lah kasih pemahaman pada masyarakat. Padahal td sudah menyerahkan ke kantor pajak tetap tidak bisa membuat NPWP",negative,LABEL_4
+Dede Skp,1,2026-04-14 04:40:44,"aplikasi masih banyak bug, terutama untuk otp no telpon tidak muncul muncul",negative,LABEL_2
+Doni Hendrianto,1,2026-04-14 01:02:20,tidak dapat verif lgsg force close,neutral,LABEL_4
+leonardo turangan,1,2026-04-13 11:38:12,tidak bisa masuk pada aplikasi padahal sudah verifikasi wajah dan data email serta telepon sudah di konfirmasi benar oleh aplikasi. saya jadi kuatir jangan sampai ini aplikasi spam pengambil data wajib pajak,negative,LABEL_4
+Baitul Rahman (Rahman),1,2026-04-13 08:54:29,mau masuk error trooosss,negative,LABEL_1
+Hans Arthur,1,2026-04-13 06:08:21,"aplikasi sampah, verifikasi image berulang-ulang gagal terus, buang2 anggaran aja,",negative,LABEL_4
+Yohan Sulaiman Abah Akbar,5,2026-04-13 05:13:48,sangat membatu para karyawan untuk simpanan di masa pra kerja,positive,LABEL_4
+Agus Wirawan,1,2026-04-13 03:50:20,aplikasi aneh sering eror,negative,LABEL_1
+Angga Saputra,1,2026-04-13 03:26:42,banyakan di tilep biaya r&d nya ini aplikasi 🤣 gak usah saya jelasin dah ya kenapa saya tulis begini yang lain udah banyak jelasin di bawah,negative,LABEL_4
+Amir Mahmud,1,2026-04-12 23:06:12,aplikasi pemerintah ngga ada yang beres,negative,LABEL_2
+sell a,1,2026-04-12 12:26:56,"fitur-fitur ga guna, nyusahin aja",negative,LABEL_4
+Fajar fes,1,2026-04-12 12:09:23,MAU LAPOR PAJAK AJA SUSAH BENER JELEK PELAYANAN NYA,negative,LABEL_2
+agung Coeg,1,2026-04-12 10:17:28,apk gk jelas bikin ribet,negative,LABEL_4
+Mhmd yogi Pratama,1,2026-04-12 09:57:47,banyak bug nya,negative,LABEL_4
+Feri Fadli,1,2026-04-12 09:07:27,"aplikasinya sampah gak bisa buat login padahal sudh di verifikasi, sering ulang kata sandi via email yg terdaftar malah keterangan emailnya tidak valid, di ubah ke nomer, malah gak dpt notifikasi nya..",negative,LABEL_4
+Rudi Hadiyanto,1,2026-04-11 16:46:57,Nyieun npwp ge rudet anyingg,neutral,LABEL_4
+Budi Saefulloh,2,2026-04-11 15:34:27,"susah banget masuknya, sudah masuk sudah di isi bingung mau di klik di selesaikannya, malah muter2. gampang pakai e-Filling dari pada coretak",negative,LABEL_4
+Aji Permadi abdulah,5,2026-04-11 15:23:09,kembang terus sistem ya agar lebih lancar dan baik terima kasih atas kemudahan ya,positive,LABEL_4
+Jhimmy Frans Rantung 6879,5,2026-04-11 09:55:07,saya udah dipandu terimakasih,neutral,LABEL_4
+cintiara 20,1,2026-04-11 01:46:44,buruk di persulit gak mempermudah banget,negative,LABEL_4
+Santo,1,2026-04-11 00:53:55,Hadeuh..... Tolong Aplikasinya bikin yang bener lah biar bisa digunakan,negative,LABEL_4
+- Prasetyo,1,2026-04-10 15:33:57,Sampah !,negative,LABEL_1
+Rumah Outfit,1,2026-04-10 13:33:33,"aplikasi tidak sangat membingungkan,",negative,LABEL_1
+Wayan Sumitra,1,2026-04-10 12:40:02,"sekelas aplikasi negara seperti ini?? verifikasi email dan no hp tidak ada dikirim , katanya mempermudah tapi kok mempersulit?",negative,LABEL_4
+TAUFIK HIDAYAT,5,2026-04-10 11:51:06,mantap,positive,LABEL_1
+Vario Merah125,1,2026-04-10 05:50:30,apk setengah mateng,negative,LABEL_1
+ABD. MUJIBUR ROHMAN,5,2026-04-10 05:44:42,mantap,positive,LABEL_1
+Kushardiman Kushardiman,1,2026-04-10 01:30:06,"Mau aktivasi akun, disuruh ambil foto, udah beres katanya foto tidak sesuai dengan data base, padahal gak pernah oplas, gak pake kacamata atau aksesoris apapun juga, ini gimana sih?",negative,LABEL_4
+Tatang Rustandi,1,2026-04-10 01:24:49,"tidak bisa merubah data no telpon dll di aflikasi ini, mau download kartu electronic jg tdk ada, masih bagusan aplikasi lama",negative,LABEL_4
+Abdul Hakim,1,2026-04-09 21:05:35,"tidak bisa login, mau ganti kata sandi tidak bisa. makin parah aplikasi pemerintah",negative,LABEL_4
+Tasya Amanda,2,2026-04-09 19:39:01,pengen login susah banget? gak bisa terus di web gak bisa di aplikasi gak bisa apa tujuannya dong ini aplikasi dibuat?,negative,LABEL_2
+Adjat Munajat,5,2026-04-09 15:35:59,mantap,positive,LABEL_1
+Anggi 2003,1,2026-04-09 12:28:50,apk tai,negative,LABEL_1
+ipen ipen,5,2026-04-09 12:24:27,lebih mudah,positive,LABEL_1
+albert einstein,1,2026-04-09 09:12:53,permintaan login selalu gagal tidak tau masalahnya apa,negative,LABEL_1
+Abdullah Rumkhul,5,2026-04-09 08:55:15,lumayan bagus dan mudah,positive,LABEL_4
+Fania Putri,1,2026-04-09 06:33:47,"ribet bangetttt , saya yg anak muda aja kesusahan banget buat buka dan pengen tahu nomer NPWP nya aja ,udah bolak balik aktivasi masih susah login. apalagi yg ga melek gadget. ya ampun bikin emosi ajaaa",negative,LABEL_4
+Abu hanifah,1,2026-04-09 05:42:57,"aplikasi bagussss bangeytt woooiiii bikin aplikasi yang benerrrrr, pajak kan duitnye banyakkk !! apaansi ngirim kode OTP aje ga kekirim kirim kocakkkk malu sekelas punya negara begini, kerja lu pada ngapain sii",negative,LABEL_4
+Alvian Sch,3,2026-04-09 04:34:32,"muter² suweee, Jane ISO PO Ra gae aplikasi",negative,LABEL_2
+Annas Kristiantara G,5,2026-04-09 03:08:44,baik sekali terimakasih,positive,LABEL_4
+wahida dewi,1,2026-04-08 20:42:53,Jelek banget sampe gak lapor spt. bomat deh. login aja gak bisa,negative,LABEL_4
+Muhammad Bilal,1,2026-04-08 13:39:42,"Aplikasi apaan ini, banyak bug bjir, udah ngisi form berkali kali masih gagal terus, terus minta bantuan di telpon malah di tutup",negative,LABEL_4
+Mujiz Mujiz,1,2026-04-08 10:29:14,apk eror terus gk bisa login,negative,LABEL_4
